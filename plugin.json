@@ -1,0 +1,17 @@
+{
+  "name": "xnk-post-clearance-audit-prep",
+  "displayName": "Chuẩn bị hồ sơ và giải trình khi kiểm tra sau thông quan hải quan",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/xnk-post-clearance-audit-prep",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn bị hồ sơ và giải trình khi kiểm tra sau thông quan hải quan - rà soát rủi ro toàn diện trước kỳ Kiểm tra sau thông quan (KTSTQ) tại trụ sở cơ | AI Skill Xuất nhập khẩu & Hải quan",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill xnk-post-clearance-audit-prep cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho xnk-post-clearance-audit-prep"
+  ]
+}
